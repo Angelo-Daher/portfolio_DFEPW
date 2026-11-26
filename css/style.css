@@ -1,0 +1,70 @@
+body {
+  background-color: #0a1128;
+  color: #e6eaf7;
+}
+
+.menu {
+  background-color: #0a1128;
+  border-bottom: 1px solid #1f2a52;
+}
+
+.inicio {
+  padding: 150px 0 100px 0;
+  background-color: #101a3d;
+}
+
+.inicio h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.saudacao {
+  color: #6ea8fe;
+}
+
+.secao {
+  padding: 80px 0;
+}
+
+.fundo-claro {
+  background-color: #101a3d;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+.foto {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 4px solid #6f42c1;
+}
+
+.card {
+  background-color: #0a1128;
+  border: 1px solid #1f2a52;
+}
+
+.card i {
+  color: #6ea8fe;
+}
+
+.escondido {
+  display: none;
+}
+
+.rodape {
+  padding: 20px 0 0 0;
+  border-top: 1px solid #1f2a52;
+}
+
+/* Celular */
+@media (max-width: 576px) {
+  .inicio h1 {
+    font-size: 2.3rem;
+  }
+  .secao {
+    padding: 50px 0;
+  }
+}
